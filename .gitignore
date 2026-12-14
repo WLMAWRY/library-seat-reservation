@@ -1,0 +1,22 @@
+# 运行时数据库（含账号与密码哈希，绝不入库）
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# 运行日志
+*.log
+
+# 外网穿透程序：体积 55MB，且各平台版本不同，请自行按 README 下载
+tools/cloudflared.exe
+tools/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
