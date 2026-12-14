@@ -1,0 +1,9 @@
+# Windows 批处理必须以 CRLF 换行，否则在 Windows 上无法正常执行
+*.bat text eol=crlf
+
+# 源码与文档保持 LF
+*.py   text eol=lf
+*.js   text eol=lf
+*.css  text eol=lf
+*.html text eol=lf
+*.md   text eol=lf
